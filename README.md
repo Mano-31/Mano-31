@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=MANOGARAN%20P&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING%20%7C%20ANALYTICS&descAlignY=60&descSize=16" width="100%" />
@@ -230,4 +229,3 @@ A classification project covering data cleaning, feature engineering, explorator
 ⭐ Thanks for visiting my GitHub profile!
 
 </div>
-```
