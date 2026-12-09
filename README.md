@@ -153,11 +153,11 @@ A classification project covering data cleaning, feature engineering, explorator
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mano-31&show_icons=true&theme=omni&title_color=FF69B4&icon_color=EF93C4&text_color=ffffff&bg_color=151515&hide_border=true" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=Mano-31&show_icons=true&theme=omni&title_color=FF69B4&icon_color=EF93C4&text_color=ffffff&bg_color=151515&hide_border=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mano-31&layout=compact&theme=omni&title_color=FF69B4&text_color=ffffff&bg_color=151515&hide_border=true" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mano-31&layout=compact&theme=omni&title_color=FF69B4&text_color=ffffff&bg_color=151515&hide_border=true" />
 
-<br/><br/>
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=Mano-31&theme=omni&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" />
 
@@ -169,7 +169,7 @@ A classification project covering data cleaning, feature engineering, explorator
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mano-31&bg_color=151515&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" />
+<img src="https://ghchart.rshah.org/FF69B4/Mano-31" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
