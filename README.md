@@ -143,8 +143,11 @@ A classification project covering data cleaning, feature engineering, explorator
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+### Tools
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter Notebook" />
 </div>
 
 ---
