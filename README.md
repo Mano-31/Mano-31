@@ -83,7 +83,7 @@ An end-to-end financial fraud detection system using exploratory data analysis, 
 
 **Tech Stack:** Python, XGBoost, Scikit-learn, SMOTE, Streamlit
 
-[Explore My GitHub](https://github.com/Mano-31)
+[Explore My GitHub](https://github.com/Mano-31/AI-Fraud-Detection-Financial-Risk)
 
 ### 2. AI-Based Predictive Maintenance System
 
@@ -99,7 +99,7 @@ An end-to-end weekly retail sales forecasting project involving data preprocessi
 
 **Tech Stack:** Python, XGBoost, Streamlit, FastAPI, Plotly
 
-[Explore My GitHub](https://github.com/Mano-31)
+[Explore My GitHub](https://github.com/Mano-31/Retail_Demand_Forecasting)
 
 ### 4. Data Science Job Salary Analysis
 
@@ -107,7 +107,7 @@ A data analytics project using Python, Excel, and Power BI to explore salary tre
 
 **Tech Stack:** Python, Pandas, NumPy, Excel, Power BI
 
-[Explore My GitHub](https://github.com/Mano-31)
+[Explore My GitHub](https://github.com/Mano-31/Data-Science-Salary-Analysis)
 
 ### 5. Titanic Survival Prediction
 
@@ -115,7 +115,7 @@ A classification project covering data cleaning, feature engineering, explorator
 
 **Tech Stack:** Python, Pandas, Seaborn, Scikit-learn, Logistic Regression
 
-[Explore My GitHub](https://github.com/Mano-31)
+[Explore My GitHub](https://github.com/Mano-31/Titanic-Survival-Prediction)
 
 ---
 
