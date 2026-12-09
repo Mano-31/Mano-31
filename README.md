@@ -181,7 +181,6 @@ A machine learning classification project involving data cleaning, exploratory d
   <img src="https://raw.githubusercontent.com/Mano-31/Mano-31/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
 </div>
 
-\<!-- To enable the contribution snake: Create a GitHub Actions workflow in .github/workflows/snake.yml. Configure it to generate the contribution snake SVG and publish the generated file to the output branch. -->
 
 ---
 
